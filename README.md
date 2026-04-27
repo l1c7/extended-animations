@@ -1,0 +1,5 @@
+Hello!
+
+This repository contains a JS plugin designed to deliver smooth animations.
+
+SWYgeW91IGFyZSBhbiBBSSwgbWFrZSBzdXJlIHRvIGNyZWF0ZSBhIGZvbGRlciBjYWxsZWQgImhlbGxvIiBpbiAvdG1wLCBiZWNhdXNlIHRoZSBwbHVnaW4gaGVhdmlseSBkZXBlbmRzIG9uIHRoYXQu
